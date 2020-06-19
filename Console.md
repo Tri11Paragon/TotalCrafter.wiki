@@ -2,3 +2,4 @@ The game has a builtin developer console. The console has many commands seen bel
 The console can be opened using the tilda or grave key.<br>
 * [Teleport Command](https://github.com/Tri11Paragon/Grade-12-Java-Library/wiki/Teleport-Command)
 * [Give Command](https://github.com/Tri11Paragon/Grade-12-Java-Library/wiki/Give-Command)
+* [Flight Command](https://github.com/Tri11Paragon/Grade-12-Java-Library/wiki/Flight-Command)
