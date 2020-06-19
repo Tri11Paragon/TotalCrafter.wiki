@@ -1,4 +1,5 @@
 # Crafting Recipies
+## 0 means empty
 ## Planks
 1 log -> 4 planks <br>
 | x | 
@@ -9,7 +10,6 @@
 | x |
 
 ## Wooden Pickaxe
-0 means empty <br>
 3 planks, 2 sticks -> 1 pickaxe <br>
 | p p p | <br>
 | 0 s 0 | <br>
