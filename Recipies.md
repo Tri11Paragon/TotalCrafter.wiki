@@ -36,7 +36,7 @@
 ## Furnace
 8 cobblestone -> 1 furnace<br>
 | c c c |<br>
-| c   c |<br>
+| c 0 c |<br>
 | c c c |
 
 ## Chest
