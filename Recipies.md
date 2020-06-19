@@ -1,96 +1,97 @@
 # Crafting Recipies
 ## Planks
-1 log -> 4 planks
-| x |
+1 log -> 4 planks <br>
+| x | 
 
 ## Sticks
-2 planks -> 16 sticks
-| x |
+2 planks -> 16 sticks <br>
+| x | <br>
 | x |
 
 ## Wooden Pickaxe
-3 planks, 2 sticks -> 1 pickaxe
-| p p p |
-|   s   |
-|   s   |
+0 means empty <br>
+3 planks, 2 sticks -> 1 pickaxe <br>
+| p p p | <br>
+| 0 s 0 | <br>
+| 0 s 0 |
 
 ## Cobblestone Pickaxe
-3 cobblestone, 2 sticks -> 1 pickaxe
-| c c c |
-|   s   |
-|   s   |
+3 cobblestone, 2 sticks -> 1 pickaxe <br>
+| c c c |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 ## Iron Pickaxe
-3 iron ingots, 2 sticks -> 1 pickaxe
-| i i i |
-|   s   |
-|   s   |
+3 iron ingots, 2 sticks -> 1 pickaxe<br>
+| i i i |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 ## Diamond Pickaxe
-3 diamonds, 2 sticks -> 1 pickaxe
-| d d d |
-|   s   |
-|   s   |
+3 diamonds, 2 sticks -> 1 pickaxe<br>
+| d d d |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 ## Furnace
-8 cobblestone -> 1 furnace
-| c c c |
-| c   c |
+8 cobblestone -> 1 furnace<br>
+| c c c |<br>
+| c   c |<br>
 | c c c |
 
 ## Chest
-8 planks -> 1 chest
-| p p p |
-| p   p |
+8 planks -> 1 chest<br>
+| p p p |<br>
+| p 0 p |<br>
 | p p p |
 
 ## Wood Axe
-3 planks, 2 stick -> 1 axe
-| p p   |
-| p s   |
-|   s   |
+3 planks, 2 stick -> 1 axe<br>
+| p p 0 |<br>
+| p s 0 |<br>
+| 0 s 0 |
 
 ## Stone Axe
-3 cobblestone, 2 stick -> 1 axe
-| c c   |
-| c s   |
-|   s   |
+3 cobblestone, 2 stick -> 1 axe<br>
+| c c 0 |<br>
+| c s 0 |<br>
+| 0 s 0 |
 
 ## Iron Axe
-3 iron ingots, 2 stick -> 1 axe
-| i i   |
-| i s   |
-|   s   |
+3 iron ingots, 2 stick -> 1 axe<br>
+| i i 0 |<br>
+| i s 0 |<br>
+| 0 s 0 |
 
 ## Diamond Axe
-3 diamonds, 2 stick -> 1 axe
-| d d   |
-| d s   |
-|   s   |
+3 diamonds, 2 stick -> 1 axe<br>
+| d d 0 |<br>
+| d s 0 |<br>
+| 0 s 0 |
 
 ## Wood Shovel
-1 planks, 2 sticks -> 1 shovel
-|   p   |
-|   s   |
-|   s   |
+1 planks, 2 sticks -> 1 shovel<br>
+| 0 p 0 |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 ## Stone Shovel
-1 cobblestone, 2 sticks -> 1 shovel
-|   c   |
-|   s   |
-|   s   |
+1 cobblestone, 2 sticks -> 1 shovel<br>
+| 0 c 0 |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 ## Iron Shovel
-1 iron ingot, 2 sticks -> 1 shovel
-|   i   |
-|   s   |
-|   s   |
+1 iron ingot, 2 sticks -> 1 shovel<br>
+| 0 i 0 |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 ## Diamond Shovel
-1 diamond, 2 sticks -> 1 shovel
-|   d   |
-|   s   |
-|   s   |
+1 diamond, 2 sticks -> 1 shovel<br>
+| 0 d 0 |<br>
+| 0 s 0 |<br>
+| 0 s 0 |
 
 # Smelting Recipies
 ## Iron Ingots
