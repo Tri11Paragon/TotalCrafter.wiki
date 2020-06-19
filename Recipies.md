@@ -1,5 +1,5 @@
 # Crafting Recipies
-## 0 means empty
+### 0 means empty
 ## Planks
 1 log -> 4 planks <br>
 | x | 
