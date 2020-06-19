@@ -4,5 +4,5 @@ The give command allows the player to give themselves items.<br>
 * give
 
 ## Command Input
-$>give id amount
-$>give id (gives only 1 item)
+$>alias id amount <br>
+$>alias id (gives only 1 item)
